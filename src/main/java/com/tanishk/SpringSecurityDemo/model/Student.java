@@ -1,4 +1,4 @@
-package com.tanishk.SpringSecurityDemo.Student;
+package com.tanishk.SpringSecurityDemo.model;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
